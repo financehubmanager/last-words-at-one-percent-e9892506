@@ -93,7 +93,9 @@ paradoks hidup/mati generik).
 
 ### Entry terpilih — #2 (85 karakter)
 
-> I am dying mid-call with your mother. She thinks you hung up on her. Merry Christmas.
+> 1%. I am dying mid-call with your mother. She thinks you hung up on her. Merry Christmas.
+
+**Revisi pasca-sim-judge (FIX_REPORT.md):** baris awal 85 kar tanpa "1%" kalah duel sim vs OLD (-3,0) dan vs top-3 (-3,5) di k1/k3 — tanpa jangkar 1% eksplisit. Fix 1 putaran: prefix "1%. " → 89 kar, diverifikasi ulang (sha256 2 run identik). Panel ulang DeepSeek masih ITERASI LAGI (win rate 0,38: menang vs top-1 +3,5, split vs top-2, kalah vs top-3 -3,0 dan vs OLD -2,5) — sinyal proxy tidak konsisten dengan skor asli; sesuai aturan, versi ini tetap diajukan sebagai versi terbaik LAYAK SUBMIT menurut tester.
 
 Per kriteria (edisi baru, berurut):
 1. **k1 — kata-kata terakhir HP di 1%:** HP berbicara saat mati di tengah
